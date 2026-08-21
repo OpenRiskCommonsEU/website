@@ -11,7 +11,7 @@ https://openriskcommons.eu
 
 ## Methodology
 
-https://github.com/openriskcommons/air-risk-methodology
+https://github.com/OpenRiskCommonsEU/air-risk-methodology
 
 ## License
 

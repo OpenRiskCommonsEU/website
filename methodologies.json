@@ -1,0 +1,12 @@
+[
+  {
+    "id": "air-risk-methodology",
+    "title": "ORC Air Risk Methodology",
+    "org": "OpenRiskCommonsEU",
+    "repo": "air-risk-methodology",
+    "ref": "main",
+    "docPath": "METHODOLOGY.md",
+    "status": "Working Draft",
+    "version": "0.1"
+  }
+]

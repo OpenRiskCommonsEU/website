@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Methodology &middot; Open Risk Commons</title>
+
+  <meta
+    name="description"
+    content="Read Open Risk Commons methodologies, fetched live from their source repositories."
+  >
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="methodology.css">
+</head>
+
+<body>
+
+  <div class="methodology-layout">
+
+    <aside class="methodology-sidebar">
+      <p class="eyebrow"><a href="index.html">Open Risk Commons</a></p>
+
+      <h2>Methodologies</h2>
+      <nav id="methodology-list" aria-label="Methodologies">
+        <p class="notice">Loading&hellip;</p>
+      </nav>
+
+      <h2>Chapters</h2>
+      <nav id="chapter-toc" aria-label="Chapters"></nav>
+    </aside>
+
+    <main id="doc-content" class="methodology-content">
+      <p class="notice">Loading&hellip;</p>
+    </main>
+
+  </div>
+
+  <noscript>
+    <div class="noscript-notice">
+      This page renders methodology documents fetched live from GitHub and
+      requires JavaScript. You can read them directly on
+      <a href="https://github.com/OpenRiskCommonsEU">GitHub</a> instead.
+    </div>
+  </noscript>
+
+  <script src="vendor/marked.min.js"></script>
+  <script src="vendor/purify.min.js"></script>
+  <script src="js/slug.js"></script>
+  <script src="js/methodology.js"></script>
+
+</body>
+</html>
