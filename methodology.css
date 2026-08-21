@@ -1,16 +1,24 @@
+/* Overrides styles.css's global `main, footer { width: min(...); margin: 0
+   auto }` rule, which otherwise centers and caps #doc-content (a <main>
+   element) independently of the grid below. */
+.methodology-layout,
+.methodology-content {
+  width: 100%;
+  margin: 0;
+}
+
 .methodology-layout {
   display: grid;
-  grid-template-columns: 240px minmax(0, 1fr);
+  grid-template-columns: 260px minmax(0, 1fr);
   gap: 48px;
-  width: min(calc(var(--max-width) + 240px + 48px), calc(100% - 48px));
-  margin: 0 auto;
-  padding: 48px 0 80px;
+  padding: 32px 40px 80px;
   align-items: start;
+  box-sizing: border-box;
 }
 
 .methodology-sidebar {
   position: sticky;
-  top: 48px;
+  top: 32px;
 }
 
 .methodology-sidebar .eyebrow {
@@ -159,6 +167,8 @@
 @media (max-width: 800px) {
   .methodology-layout {
     grid-template-columns: 1fr;
+    padding: 24px 20px 60px;
+    gap: 32px;
   }
 
   .methodology-sidebar {

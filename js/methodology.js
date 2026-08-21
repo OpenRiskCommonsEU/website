@@ -136,7 +136,10 @@
     renderNotice('loading', 'Loading ' + escapeHtml(entry.title) + '…');
 
     var url = rawUrl(entry);
-    fetch(url)
+    // no-store: raw.githubusercontent.com sends max-age=300, so without
+    // this the browser would silently reuse a stale copy for 5 minutes
+    // after any prior visit instead of showing what's actually published.
+    fetch(url, { cache: 'no-store' })
       .then(function (res) {
         if (!res.ok) {
           throw Object.assign(new Error('HTTP ' + res.status), { httpStatus: res.status, url: url });
@@ -173,7 +176,7 @@
   }
 
   function loadManifest() {
-    return fetch('methodologies.json').then(function (res) {
+    return fetch('methodologies.json', { cache: 'no-store' }).then(function (res) {
       if (!res.ok) throw new Error('manifest HTTP ' + res.status);
       return res.json();
     });
